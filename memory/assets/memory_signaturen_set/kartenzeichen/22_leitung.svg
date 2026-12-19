@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+<rect width="100%" height="100%" fill="white"/>
+
+<path d="M180 390 L220 170 L260 390" fill="none" stroke="#111" stroke-width="14"/>
+<path d="M340 390 L380 170 L420 390" fill="none" stroke="#111" stroke-width="14"/>
+<path d="M200 240 L240 240 M210 205 L230 205 M190 275 L250 275" stroke="#111" stroke-width="10"/>
+<path d="M360 240 L400 240 M370 205 L390 205 M350 275 L410 275" stroke="#111" stroke-width="10"/>
+<path d="M240 215 C290 195 310 195 360 215" fill="none" stroke="#111" stroke-width="10"/>
+<text x="300" y="565" text-anchor="middle" font-family="Arial" font-size="38" fill="#111">Leitung</text>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+<rect width="100%" height="100%" fill="white"/>
+
+<rect x="180" y="220" width="240" height="170" rx="4" fill="none" stroke="#111" stroke-width="18"/>
+<polygon points="160,230 300,120 440,230" fill="none" stroke="#111" stroke-width="18" stroke-linejoin="round"/>
+<rect x="270" y="285" width="60" height="105" fill="none" stroke="#111" stroke-width="16"/>
+<rect x="205" y="265" width="42" height="42" fill="none" stroke="#111" stroke-width="14"/>
+<rect x="355" y="265" width="42" height="42" fill="none" stroke="#111" stroke-width="14"/>
+<text x="300" y="565" text-anchor="middle" font-family="Arial" font-size="38" fill="#111">Haus</text>
+</svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+<rect width="100%" height="100%" fill="white"/>
+
+<path d="M170 160 L170 380" stroke="#111" stroke-width="10"/>
+<path d="M170 205 C142 189 142 221 170 205" fill="none" stroke="#111" stroke-width="8"/>
+<path d="M170 205 C198 189 198 221 170 205" fill="none" stroke="#111" stroke-width="8"/>
+<path d="M170 255 C142 239 142 271 170 255" fill="none" stroke="#111" stroke-width="8"/>
+<path d="M170 255 C198 239 198 271 170 255" fill="none" stroke="#111" stroke-width="8"/>
+<path d="M170 305 C142 289 142 321 170 305" fill="none" stroke="#111" stroke-width="8"/>
+<path d="M170 305 C198 289 198 321 170 305" fill="none" stroke="#111" stroke-width="8"/>
+<path d="M170 355 C142 339 142 371 170 355" fill="none" stroke="#111" stroke-width="8"/>
+<path d="M170 355 C198 339 198 371 170 355" fill="none" stroke="#111" stroke-width="8"/>
+<path d="M240 160 L240 380" stroke="#111" stroke-width="10"/>
+<path d="M240 205 C212 189 212 221 240 205" fill="none" stroke="#111" stroke-width="8"/>
+<path d="M240 205 C268 189 268 221 240 205" fill="none" stroke="#111" stroke-width="8"/>
+<path d="M240 255 C212 239 212 271 240 255" fill="none" stroke="#111" stroke-width="8"/>
+<path d="M240 255 C268 239 268 271 240 255" fill="none" stroke="#111" stroke-width="8"/>
+<path d="M240 305 C212 289 212 321 240 305" fill="none" stroke="#111" stroke-width="8"/>
+<path d="M240 305 C268 289 268 321 240 305" fill="none" stroke="#111" stroke-width="8"/>
+<path d="M240 355 C212 339 212 371 240 355" fill="none" stroke="#111" stroke-width="8"/>
+<path d="M240 355 C268 339 268 371 240 355" fill="none" stroke="#111" stroke-width="8"/>
+<path d="M310 160 L310 380" stroke="#111" stroke-width="10"/>
+<path d="M310 205 C282 189 282 221 310 205" fill="none" stroke="#111" stroke-width="8"/>
+<path d="M310 205 C338 189 338 221 310 205" fill="none" stroke="#111" stroke-width="8"/>
+<path d="M310 255 C282 239 282 271 310 255" fill="none" stroke="#111" stroke-width="8"/>
+<path d="M310 255 C338 239 338 271 310 255" fill="none" stroke="#111" stroke-width="8"/>
+<path d="M310 305 C282 289 282 321 310 305" fill="none" stroke="#111" stroke-width="8"/>
+<path d="M310 305 C338 289 338 321 310 305" fill="none" stroke="#111" stroke-width="8"/>
+<path d="M310 355 C282 339 282 371 310 355" fill="none" stroke="#111" stroke-width="8"/>
+<path d="M310 355 C338 339 338 371 310 355" fill="none" stroke="#111" stroke-width="8"/>
+<path d="M380 160 L380 380" stroke="#111" stroke-width="10"/>
+<path d="M380 205 C352 189 352 221 380 205" fill="none" stroke="#111" stroke-width="8"/>
+<path d="M380 205 C408 189 408 221 380 205" fill="none" stroke="#111" stroke-width="8"/>
+<path d="M380 255 C352 239 352 271 380 255" fill="none" stroke="#111" stroke-width="8"/>
+<path d="M380 255 C408 239 408 271 380 255" fill="none" stroke="#111" stroke-width="8"/>
+<path d="M380 305 C352 289 352 321 380 305" fill="none" stroke="#111" stroke-width="8"/>
+<path d="M380 305 C408 289 408 321 380 305" fill="none" stroke="#111" stroke-width="8"/>
+<path d="M380 355 C352 339 352 371 380 355" fill="none" stroke="#111" stroke-width="8"/>
+<path d="M380 355 C408 339 408 371 380 355" fill="none" stroke="#111" stroke-width="8"/>
+<path d="M450 160 L450 380" stroke="#111" stroke-width="10"/>
+<path d="M450 205 C422 189 422 221 450 205" fill="none" stroke="#111" stroke-width="8"/>
+<path d="M450 205 C478 189 478 221 450 205" fill="none" stroke="#111" stroke-width="8"/>
+<path d="M450 255 C422 239 422 271 450 255" fill="none" stroke="#111" stroke-width="8"/>
+<path d="M450 255 C478 239 478 271 450 255" fill="none" stroke="#111" stroke-width="8"/>
+<path d="M450 305 C422 289 422 321 450 305" fill="none" stroke="#111" stroke-width="8"/>
+<path d="M450 305 C478 289 478 321 450 305" fill="none" stroke="#111" stroke-width="8"/>
+<path d="M450 355 C422 339 422 371 450 355" fill="none" stroke="#111" stroke-width="8"/>
+<path d="M450 355 C478 339 478 371 450 355" fill="none" stroke="#111" stroke-width="8"/>
+<text x="300" y="565" text-anchor="middle" font-family="Arial" font-size="38" fill="#111">Reben</text>
+</svg>

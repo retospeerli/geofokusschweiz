@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="de-CH">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+    <title>Memory Kartensignaturen – Fotos und Druckbögen</title>
+    <link rel="stylesheet" href="./signaturen/style.css" />
+    <link rel="icon" href="../gemeinsam/signet.svg" />
+    <script defer src="../gemeinsam/navigation.js"></script>
+  </head>
+  <body>
+    <geo-nav bereich="memory"></geo-nav>
+    <header>
+      <a href="./index.html">← Zurück zum Memorykartengenerator</a>
+      <h1>Memory Kartensignaturen – echte Fotos und Druckbögen</h1>
+      <div class="muted">
+        22 Kartenzeichen · 22 passende echte Fotos · druckfertig in 60 × 60 mm · separate Kategorie-ZIPs
+      </div>
+    </header>
+    <main>
+      <section class="card">
+        <h2>1. Fotos zusammenstellen</h2>
+        <p>
+          Die Fotovorschläge stammen von
+          <a href="https://commons.wikimedia.org/" target="_blank" rel="noopener">Wikimedia Commons</a>
+          . Prüfe jedes Motiv optisch und wähle ein passendes Bild. Es werden nur Dateien mit einer
+          unterstützten freien Lizenz vorgeschlagen. Autor und Lizenz werden im ZIP dokumentiert.
+        </p>
+        <div class="notice">
+          <strong>Hinweis:</strong>
+          Die vorhandenen schwarzen Symbole sind vereinfachte Lernzeichen aus Version 1.2, keine
+          amtlichen swisstopo-Signaturen.
+          <a
+            href="https://www.swisstopo.admin.ch/dam/de/sd-web/2Z6YZ2roT2rm/symbols_de.pdf"
+            target="_blank"
+            rel="noopener"
+          >
+            Amtliche swisstopo-Zeichenerklärung
+          </a>
+          .
+          <br />
+          <strong>Fotos:</strong>
+          Bilder werden nicht erfunden. Für abstrakte Kartenzeichen wie Höhenlinien und Tiefenlinien
+          braucht es ein geeignetes Foto der realen Landschaft oder eine eigene Fotografie – eine
+          Fotoaufnahme zeigt diese Linien nicht direkt.
+        </div>
+        <div class="actions">
+          <button class="primary" id="searchAll">Alle 22 Fotovorschläge suchen</button>
+          <button id="loadStored">Bereits auf GitHub gespeicherte Fotos laden</button>
+          <span id="count" class="muted">0 / 22 Fotos ausgewählt</span>
+        </div>
+      </section>
+      <section class="card">
+        <h2>2. Druckeinstellungen und Download</h2>
+        <div class="actions">
+          <label class="field">
+            Seitenlänge
+            <input id="mm" type="number" value="60" min="30" max="95" step="1" style="width: 90px" />
+            mm
+          </label>
+          <label class="field">
+            Druckauflösung
+            <select id="dpi">
+              <option value="300" selected>300 dpi</option>
+              <option value="600">600 dpi</option>
+              <option value="150">150 dpi</option>
+            </select>
+          </label>
+          <a
+            class="btn"
+            href="./assets/memory_print/memory_kartenzeichen_A4_60mm.pdf"
+            target="_blank"
+            download
+          >
+            PDF: Kartensymbole (60 mm)
+          </a>
+          <a
+            class="btn"
+            href="./assets/memory_print/memory_rueckseiten_A4_60mm.pdf"
+            target="_blank"
+            download
+          >
+            PDF: Rückseiten (60 mm)
+          </a>
+        </div>
+        <p class="muted">
+          Die PDFs werden als A4-Druckbögen mit exakten Kartenabmessungen erzeugt. Bei 60 mm passen 12
+          Karten auf einen Bogen. Ausdruck immer bei
+          <strong>100 % / tatsächlicher Grösse</strong>
+          .
+        </p>
+        <div class="actions" id="exportButtons">
+          <button id="exportAll" disabled>Vollständiges Memory als ZIP herunterladen</button>
+          <button id="exportGebaeude" disabled>Gebäude &amp; Bauwerke</button>
+          <button id="exportLandschaft" disabled>Landschaft</button>
+          <button id="exportVerkehr" disabled>Verkehrswege</button>
+          <button id="exportSonstiges" disabled>Sonstiges</button>
+        </div>
+        <p class="muted">
+          Im ZIP: echte JPG-Fotos, SVG-Symbole, Memory-Vorderseiten als PDF, Rückseiten als PDF,
+          Quellen-/Lizenzliste und ein direkt ins GitHub-Repo übernehmbarer Fotoordner.
+        </p>
+      </section>
+      <section>
+        <div id="status" role="status">Bereit. Fotos suchen oder eigene Fotos auswählen.</div>
+        <div id="items"></div>
+      </section>
+    </main>
+    <script type="module" src="./signaturen/app.js"></script>
+  </body>
+</html>

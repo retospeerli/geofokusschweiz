@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+<rect width="100%" height="100%" fill="white"/>
+
+<path d="M125 160 C180 70 420 70 475 160 C420 250 180 250 125 160 Z" fill="none" stroke="#111" stroke-width="10"/>
+<path d="M125 220 C180 130 420 130 475 220 C420 310 180 310 125 220 Z" fill="none" stroke="#111" stroke-width="10"/>
+<path d="M125 280 C180 190 420 190 475 280 C420 370 180 370 125 280 Z" fill="none" stroke="#111" stroke-width="10"/>
+<text x="300" y="565" text-anchor="middle" font-family="Arial" font-size="38" fill="#111">Seetiefen</text>
+</svg>

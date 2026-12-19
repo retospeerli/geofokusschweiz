@@ -1,0 +1,182 @@
+{
+  "title": "Memory-Set wichtigste Kartensignaturen",
+  "count": 22,
+  "items": [
+    {
+      "index": 1,
+      "category": "gebaeude",
+      "slug": "haus",
+      "label": "Haus",
+      "symbol_file": "kartenzeichen/01_haus.svg",
+      "photo_file": "bildkarten/01_haus.jpg"
+    },
+    {
+      "index": 2,
+      "category": "gebaeude",
+      "slug": "ruine",
+      "label": "Ruine",
+      "symbol_file": "kartenzeichen/02_ruine.svg",
+      "photo_file": "bildkarten/02_ruine.jpg"
+    },
+    {
+      "index": 3,
+      "category": "gebaeude",
+      "slug": "reservoir",
+      "label": "Reservoir",
+      "symbol_file": "kartenzeichen/03_reservoir.svg",
+      "photo_file": "bildkarten/03_reservoir.jpg"
+    },
+    {
+      "index": 4,
+      "category": "gebaeude",
+      "slug": "kanal",
+      "label": "Kanal",
+      "symbol_file": "kartenzeichen/04_kanal.svg",
+      "photo_file": "bildkarten/04_kanal.jpg"
+    },
+    {
+      "index": 5,
+      "category": "gebaeude",
+      "slug": "staudamm",
+      "label": "Staudamm",
+      "symbol_file": "kartenzeichen/05_staudamm.svg",
+      "photo_file": "bildkarten/05_staudamm.jpg"
+    },
+    {
+      "index": 6,
+      "category": "landschaft",
+      "slug": "see",
+      "label": "See",
+      "symbol_file": "kartenzeichen/06_see.svg",
+      "photo_file": "bildkarten/06_see.jpg"
+    },
+    {
+      "index": 7,
+      "category": "landschaft",
+      "slug": "auengebiet",
+      "label": "Auengebiet",
+      "symbol_file": "kartenzeichen/07_auengebiet.svg",
+      "photo_file": "bildkarten/07_auengebiet.jpg"
+    },
+    {
+      "index": 8,
+      "category": "landschaft",
+      "slug": "feuchtgebiet",
+      "label": "Feuchtgebiet",
+      "symbol_file": "kartenzeichen/08_feuchtgebiet.svg",
+      "photo_file": "bildkarten/08_feuchtgebiet.jpg"
+    },
+    {
+      "index": 9,
+      "category": "landschaft",
+      "slug": "wald",
+      "label": "Wald",
+      "symbol_file": "kartenzeichen/09_wald.svg",
+      "photo_file": "bildkarten/09_wald.jpg"
+    },
+    {
+      "index": 10,
+      "category": "landschaft",
+      "slug": "reben",
+      "label": "Reben",
+      "symbol_file": "kartenzeichen/10_reben.svg",
+      "photo_file": "bildkarten/10_reben.jpg"
+    },
+    {
+      "index": 11,
+      "category": "landschaft",
+      "slug": "plantage",
+      "label": "Plantage",
+      "symbol_file": "kartenzeichen/11_plantage.svg",
+      "photo_file": "bildkarten/11_plantage.jpg"
+    },
+    {
+      "index": 12,
+      "category": "landschaft",
+      "slug": "einzelbaum",
+      "label": "Einzelbaum",
+      "symbol_file": "kartenzeichen/12_einzelbaum.svg",
+      "photo_file": "bildkarten/12_einzelbaum.jpg"
+    },
+    {
+      "index": 13,
+      "category": "verkehr",
+      "slug": "autobahn",
+      "label": "Autobahn",
+      "symbol_file": "kartenzeichen/13_autobahn.svg",
+      "photo_file": "bildkarten/13_autobahn.jpg"
+    },
+    {
+      "index": 14,
+      "category": "verkehr",
+      "slug": "hauptstrasse",
+      "label": "Hauptstrasse",
+      "symbol_file": "kartenzeichen/14_hauptstrasse.svg",
+      "photo_file": "bildkarten/14_hauptstrasse.jpg"
+    },
+    {
+      "index": 15,
+      "category": "verkehr",
+      "slug": "nebenstrasse",
+      "label": "Nebenstrasse",
+      "symbol_file": "kartenzeichen/15_nebenstrasse.svg",
+      "photo_file": "bildkarten/15_nebenstrasse.jpg"
+    },
+    {
+      "index": 16,
+      "category": "verkehr",
+      "slug": "eisenbahn",
+      "label": "Eisenbahn",
+      "symbol_file": "kartenzeichen/16_eisenbahn.svg",
+      "photo_file": "bildkarten/16_eisenbahn.jpg"
+    },
+    {
+      "index": 17,
+      "category": "verkehr",
+      "slug": "bahnhof",
+      "label": "Bahnhof",
+      "symbol_file": "kartenzeichen/17_bahnhof.svg",
+      "photo_file": "bildkarten/17_bahnhof.jpg"
+    },
+    {
+      "index": 18,
+      "category": "sonstiges",
+      "slug": "hoehenlinien",
+      "label": "Höhenlinien",
+      "symbol_file": "kartenzeichen/18_hoehenlinien.svg",
+      "photo_file": "bildkarten/18_hoehenlinien.jpg"
+    },
+    {
+      "index": 19,
+      "category": "sonstiges",
+      "slug": "seetiefen",
+      "label": "Seetiefen",
+      "symbol_file": "kartenzeichen/19_seetiefen.svg",
+      "photo_file": "bildkarten/19_seetiefen.jpg"
+    },
+    {
+      "index": 20,
+      "category": "sonstiges",
+      "slug": "gelaendepunkt",
+      "label": "Geländepunkt",
+      "symbol_file": "kartenzeichen/20_gelaendepunkt.svg",
+      "photo_file": "bildkarten/20_gelaendepunkt.jpg"
+    },
+    {
+      "index": 21,
+      "category": "sonstiges",
+      "slug": "grenze",
+      "label": "Grenze",
+      "symbol_file": "kartenzeichen/21_grenze.svg",
+      "photo_file": "bildkarten/21_grenze.jpg"
+    },
+    {
+      "index": 22,
+      "category": "sonstiges",
+      "slug": "leitung",
+      "label": "Leitung",
+      "symbol_file": "kartenzeichen/22_leitung.svg",
+      "photo_file": "bildkarten/22_leitung.jpg"
+    }
+  ]
+}

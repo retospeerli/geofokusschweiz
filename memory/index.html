@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="de-CH">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Memory erstellen · GeoFokus Schweiz</title>
+    <link rel="stylesheet" href="../bibliotheken/ol/ol.css" />
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="icon" href="../gemeinsam/signet.svg" />
+    <script defer src="../gemeinsam/navigation.js"></script>
+  </head>
+  <body>
+    <geo-nav bereich="memory"></geo-nav>
+    <div class="wrap">
+      <aside>
+        <geo-download kompakt></geo-download>
+        <script src="../downloads/download.js" defer></script>
+        <div class="block">
+          <h2>1. Ausschnitte definieren</h2>
+          <div class="grid">
+            <label>
+              Quadrat im Gelände (m)
+              <input id="groundSize" type="number" min="50" step="50" value="500" />
+            </label>
+            <label>
+              Max. Ausschnitte
+              <input id="maxSelections" type="number" min="1" max="20" step="1" value="20" />
+            </label>
+          </div>
+          <p class="hint">
+            Standard: 500 × 500 m pro Memory-Karte. Klicke auf die Karte, um ein Quadrat zu platzieren.
+            Maximal 20 Ausschnitte.
+          </p>
+        </div>
+
+        <div class="block">
+          <h2>2. Bildgrösse und Druckbezug</h2>
+          <div class="grid3">
+            <label>
+              Seitenlänge auf Druck (mm)
+              <input id="printSizeMm" type="number" min="10" step="1" value="60" />
+            </label>
+            <label>
+              Druckauflösung (dpi)
+              <input id="dpi" type="number" min="72" step="1" value="300" />
+            </label>
+            <label>
+              Ausgabepixel
+              <input id="outputPx" type="number" min="128" step="1" value="709" />
+            </label>
+          </div>
+          <p class="hint">
+            Die Ausgabepixel werden automatisch aus mm und dpi berechnet, können aber manuell angepasst
+            werden. 60 mm bei 300 dpi ergeben 709 px.
+          </p>
+        </div>
+
+        <div class="block">
+          <h2>3. swisstopo-Kartenlayout</h2>
+          <div class="grid">
+            <label>
+              Kartenlayout / Signatur
+              <select id="mapLayout">
+                <option value="ch.swisstopo.pixelkarte-farbe">Automatisch (Pixelkarte Farbe)</option>
+                <option value="ch.swisstopo.landeskarte-farbe-10">LK10 – 1:10'000</option>
+                <option value="ch.swisstopo.pixelkarte-farbe-pk25.noscale">LK25 – 1:25'000</option>
+                <option value="ch.swisstopo.pixelkarte-farbe-pk50.noscale">LK50 – 1:50'000</option>
+                <option value="ch.swisstopo.pixelkarte-farbe-pk100.noscale">LK100 – 1:100'000</option>
+                <option value="ch.swisstopo.pixelkarte-farbe-pk200.noscale">LK200 – 1:200'000</option>
+                <option value="ch.swisstopo.pixelkarte-farbe-pk500.noscale">LK500 – 1:500'000</option>
+                <option value="ch.swisstopo.pixelkarte-farbe-pk1000.noscale">
+                  LK1000 – 1:1'000'000
+                </option>
+              </select>
+            </label>
+            <label>
+              Vorschau-Hintergrund
+              <select id="previewLayer">
+                <option value="ch.swisstopo.pixelkarte-farbe">Landeskarte farbig</option>
+                <option value="ch.swisstopo.pixelkarte-grau">Landeskarte grau</option>
+                <option value="ch.swisstopo.swissimage">Luftbild</option>
+              </select>
+            </label>
+          </div>
+          <p class="hint">
+            Das gewählte Kartenlayout beeinflusst nur die erzeugten Kartenbilder. Die Luftbilder werden
+            immer mit demselben Ausschnitt erzeugt.
+          </p>
+        </div>
+
+        <div class="block">
+          <h2>4. Auswahl</h2>
+          <div class="buttons">
+            <button id="clearLast">Letzten Ausschnitt löschen</button>
+            <button id="clearAll">Alle Ausschnitte löschen</button>
+          </div>
+          <p class="hint">
+            Aktuell:
+            <span class="counter" id="selectionCount">0</span>
+            /
+            <span id="selectionLimit">20</span>
+            Ausschnitte
+          </p>
+          <div id="selectionList" class="list"></div>
+        </div>
+
+        <div class="block">
+          <h2>5. Export</h2>
+          <div class="buttons">
+            <button class="ok" id="generateBtn">Bilder generieren</button>
+          </div>
+          <p class="hint">
+            Der Export erzeugt für jeden Ausschnitt zwei JPG-Dateien:
+            <span class="mono">map_XX.jpg</span>
+            und
+            <span class="mono">air_XX.jpg</span>
+            . Alles wird in einem ZIP-Ordner heruntergeladen.
+          </p>
+        </div>
+
+        <div class="block">
+          <h2>6. Fertiges Signaturen-Memory</h2>
+          <div class="buttons">
+            <a class="download-link" href="./assets/memory_signaturen_set.zip" download>
+              Früheres Signaturen-Set (schematisch) herunterladen
+            </a>
+          </div>
+          <p class="hint">
+            Enthalten sind die wichtigsten swisstopo-Kartensignaturen als saubere
+            <span class="mono">SVG</span>
+            -Dateien sowie passende Bildkarten als
+            <span class="mono">JPG</span>
+            . Der ZIP-Ordner enthält Unterordner für
+            <strong>Gebäude und Bauwerke</strong>
+            ,
+            <strong>Landschaft</strong>
+            ,
+            <strong>Verkehrswege</strong>
+            und
+            <strong>Sonstiges</strong>
+            .
+          </p>
+        </div>
+
+        <div class="block">
+          <h2>7. Echtes Foto-Memory und Druckbögen</h2>
+          <div class="buttons">
+            <a class="download-link" href="./signaturen-memory.html">
+              Echte Fotos auswählen · Druck-PDF · Kategorie-ZIPs
+            </a>
+          </div>
+          <p class="hint">
+            Neue Erweiterung: Echte, frei lizenzierte Fotos von Wikimedia Commons auswählen oder eigene
+            Fotos verwenden. Die App erzeugt daraus JPG-Paare, A4-Druckbögen und komplette bzw.
+            thematische ZIP-Pakete. Die bisherigen schematischen Illustrationen bleiben als separate
+            Vorlage erhalten.
+          </p>
+        </div>
+
+        <div id="status" class="status">Bereit. Platziere Ausschnitte auf der Karte.</div>
+      </aside>
+      <div id="map"></div>
+    </div>
+
+    <script
+      src="../bibliotheken/proj4old/proj4.js"
+      onerror="
+        document.getElementById('status').textContent =
+          'Kartenbibliothek proj4 konnte nicht geladen werden. Netzwerk/CDN prüfen.'
+      "
+    ></script>
+    <script
+      src="../bibliotheken/jszip/jszip.min.js"
+      onerror="
+        document.getElementById('status').textContent =
+          'ZIP-Bibliothek konnte nicht geladen werden. Netzwerk/CDN prüfen.'
+      "
+    ></script>
+    <script
+      src="../bibliotheken/ol/ol.js"
+      onerror="
+        document.getElementById('status').textContent =
+          'OpenLayers konnte nicht geladen werden. Netzwerk/CDN prüfen.'
+      "
+    ></script>
+    <script src="./einstellungen/druck.js"></script>
+    <script src="./karte/grundkarte.js"></script>
+    <script src="./auswahl/kartenpaare.js"></script>
+    <script src="./karte/ebenen.js"></script>
+    <script src="./export/bilddienst.js"></script>
+    <script src="./export/archiv.js"></script>
+  </body>
+</html>

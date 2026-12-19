@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+<rect width="100%" height="100%" fill="white"/>
+
+<path d="M160 220 C150 140 240 110 310 135 C400 105 470 170 445 255 C470 330 395 395 310 380 C230 395 150 330 160 220 Z" fill="#e8f4ff" stroke="#111" stroke-width="18"/>
+<text x="300" y="565" text-anchor="middle" font-family="Arial" font-size="38" fill="#111">See</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+<rect width="100%" height="100%" fill="white"/>
+
+<path d="M210 120 L250 420" stroke="#111" stroke-width="14"/>
+<path d="M390 120 L350 420" stroke="#111" stroke-width="14"/>
+<path d="M220 145 L380 145" stroke="#111" stroke-width="10"/>
+<path d="M220 190 L380 190" stroke="#111" stroke-width="10"/>
+<path d="M220 235 L380 235" stroke="#111" stroke-width="10"/>
+<path d="M220 280 L380 280" stroke="#111" stroke-width="10"/>
+<path d="M220 325 L380 325" stroke="#111" stroke-width="10"/>
+<path d="M220 370 L380 370" stroke="#111" stroke-width="10"/>
+<text x="300" y="565" text-anchor="middle" font-family="Arial" font-size="38" fill="#111">Eisenbahn</text>
+</svg>
