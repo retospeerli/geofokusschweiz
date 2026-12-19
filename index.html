@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="de-CH">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>GeoFokus Schweiz</title>
+    <link rel="icon" href="./gemeinsam/signet.svg" />
+    <link rel="stylesheet" href="./start/start.css" />
+    <script defer src="./gemeinsam/navigation.js"></script>
+    <script defer src="./downloads/download.js"></script>
+  </head>
+  <body>
+    <geo-nav bereich="start"></geo-nav>
+    <main>
+      <h1>Was möchtest du erstellen?</h1>
+      <!-- Die vier Werkzeuge sind echte Links. Sie lassen sich auch in separaten Tabs öffnen. -->
+      <nav aria-label="Werkzeuge">
+        <a href="./karte/" class="map">
+          <div>
+            <h2>Karte erstellen</h2>
+            <p>Landeskarten und Luftbilder auswählen, Wege einzeichnen und massstabgetreu drucken.</p>
+            <b aria-hidden="true">→</b>
+          </div>
+          <figure aria-hidden="true"><img src="./start/landeskarte.jpg" alt="" /></figure>
+        </a>
+        <a href="./memory/" class="pair">
+          <div>
+            <h2>Memory erstellen</h2>
+            <p>Zu jedem Kartenausschnitt das passende Luftbild als Kartenpaar speichern.</p>
+            <b aria-hidden="true">→</b>
+          </div>
+          <figure aria-hidden="true">
+            <img src="./start/landeskarte.jpg" alt="" />
+            <img src="./start/luftbild.jpg" alt="" />
+          </figure>
+        </a>
+        <a href="./hoehenprofil/" class="cut">
+          <div>
+            <h2>Höhenprofil</h2>
+            <p>Eine Schnittlinie setzen und ein Arbeitsblatt mit separatem Lösungsblatt erstellen.</p>
+            <b aria-hidden="true">→</b>
+          </div>
+          <figure aria-hidden="true"><img src="./start/profil.svg" alt="" /></figure>
+        </a>
+        <a href="./relief/" class="terrain">
+          <div>
+            <h2>3D-Relief</h2>
+            <p>Ein Gelände auswählen, als Modell betrachten und für den 3D-Druck als STL speichern.</p>
+            <b aria-hidden="true">→</b>
+          </div>
+          <figure aria-hidden="true"><img src="./start/relief.svg" alt="" /></figure>
+        </a>
+      </nav>
+      <geo-download></geo-download>
+      <footer>
+        <span>Kartendaten © swisstopo · Bahnnetz © BAV</span>
+        <span>GeoFokus Schweiz · 1.0.0</span>
+      </footer>
+    </main>
+  </body>
+</html>
