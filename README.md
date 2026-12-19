@@ -1,4 +1,4 @@
-# GeoFokus Schweiz · 1.1.0
+# GeoFokus Schweiz · 1.2.1
 
 Vier Werkzeuge für den Geografieunterricht von Reto Speerli. Die App läuft als statische Website. Der Browser verarbeitet den Kartenausschnitt, erstellt Druckdateien und berechnet die 3D-Modelle.
 

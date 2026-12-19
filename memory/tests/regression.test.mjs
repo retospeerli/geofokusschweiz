@@ -191,6 +191,8 @@ function createHarness() {
     ol,
     proj4: Object.assign(function () {}, { defs() {} }),
     JSZip,
+    // Dieser Test prüft die beiden Bildanfragen isoliert vom Canvas-Druck.
+    async addSolution() { return { sheets: [] }; },
     console,
     Blob,
     URL: URLShim,
