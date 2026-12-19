@@ -4,6 +4,7 @@ $('generateBtn').onclick = async () => {
     status('Keine Ausschnitte definiert.', 'err');
     return;
   }
+  const selected = state.selections.map(s => ({center: [...s.center]}));
   const btn = $('generateBtn');
   btn.disabled = true;
   try {
@@ -21,16 +22,16 @@ $('generateBtn').onclick = async () => {
       outputPx: px,
       mapLayoutLayer: mapLayer,
       previewLayer: $('previewLayer').value,
-      selectionCount: state.selections.length,
+      selectionCount: selected.length,
       selections: []
     };
 
-    for (let i = 0; i < state.selections.length; i++) {
-      const sel = state.selections[i];
+    for (let i = 0; i < selected.length; i++) {
+      const sel = selected[i];
       const bbox = bboxForSelection(sel.center, groundSize);
       const mapUrl = buildWmsUrl(mapLayer, bbox, px);
       const airUrl = buildWmsUrl('ch.swisstopo.swissimage-product', bbox, px);
-      status(`Erzeuge Bild ${i + 1} von ${state.selections.length} …`);
+      status(`Erzeuge Bild ${i + 1} von ${selected.length} …`);
       const [mapBlob, airBlob] = await Promise.all([fetchAsBlob(mapUrl), fetchAsBlob(airUrl)]);
       const idx = String(i + 1).padStart(2, '0');
       zip.file(`map_${idx}.jpg`, mapBlob);
@@ -43,6 +44,8 @@ $('generateBtn').onclick = async () => {
         airFile: `air_${idx}.jpg`
       });
     }
+    status("Erzeuge Übersichtskarte und Lösungsblätter …");
+    meta.solution = await addSolution(zip, meta);
     zip.file('manifest.json', JSON.stringify(meta, null, 2));
     const blob = await zip.generateAsync({ type: 'blob' });
     const a = document.createElement('a');
@@ -51,7 +54,7 @@ $('generateBtn').onclick = async () => {
     a.click();
     setTimeout(() => URL.revokeObjectURL(a.href), 2000);
     status(
-      `Fertig. ${state.selections.length * 2} JPG-Dateien und manifest.json wurden als ZIP heruntergeladen.`,
+      `Fertig. ${selected.length * 2} Kartenbilder, Übersicht, Lösungsblätter und manifest.json wurden als ZIP heruntergeladen.`,
       'ok'
     );
   } catch (err) {
