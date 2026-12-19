@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="de-CH">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#f8fafc" />
+    <meta
+      name="description"
+      content="Schweizer Landeskarten, Orthofotos und Höhenlinien im festen Massstab für den Druck. Reine Browser-App für GitHub Pages."
+    />
+    <title>Höhenprofil · GeoFokus Schweiz</title>
+    <link rel="stylesheet" href="../karte/style.css" />
+    <link rel="stylesheet" href="./profil.css" />
+    <script defer src="../bibliotheken/jspdf/jspdf.umd.min.js"></script>
+    <script defer src="../bibliotheken/jszip/jszip.min.js"></script>
+    <script defer src="../bibliotheken/geotiffold/geotiff.js"></script>
+    <script type="module" src="./start.mjs"></script>
+    <link rel="icon" href="../gemeinsam/signet.svg" />
+    <script defer src="../gemeinsam/navigation.js"></script>
+  </head>
+  <body>
+    <geo-nav bereich="hoehenprofil"></geo-nav>
+    <div id="profilStart" role="status">Karte wird vorbereitet …</div>
+  </body>
+</html>

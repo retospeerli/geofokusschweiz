@@ -1,0 +1,13 @@
+/* Alle Steuerelemente bleiben für die Kartenlogik vorhanden. Im Profilmodus
+   benötigen wir nur die Schnittlinie, die Ortssuche und den Massstab. */
+.settings > details:not(#profiles, #ausschnitt, #format),
+.workspace > .info {
+  display: none;
+}
+#profilStart {
+  padding: 40px;
+  text-align: center;
+}
+#profiles summary {
+  color: #14594e;
+}
